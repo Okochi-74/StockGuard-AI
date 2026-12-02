@@ -1,0 +1,3 @@
+InvenTrack Advanced
+Version: 3.0.0
+Features: Authentication, tenant isolation, optional PostgreSQL/Neon schemas, inventory, billing, analytics, ML anomaly review.
