@@ -1,4 +1,4 @@
-# InvenTrack Advanced — Version 3.0
+# InvenTrack Advanced
 
 Version 3 adds account registration/login, signed bearer sessions, per-store data isolation, and optional hosted PostgreSQL/Neon storage while retaining the V2 inventory, billing, CSV, audit and ML features.
 
